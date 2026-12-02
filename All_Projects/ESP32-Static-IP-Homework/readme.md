@@ -1,8 +1,8 @@
 # ESP32 Wi-Fi Connection Using Static IP Address
 
 **Course:** Embedded IoT Systems  
-**Instructor:** Dr. Nasir Mahmood  
-**Student:** Tayyaba (24-NTU-CS-FL-1094)  
+**Instructor:** Dr. Nasir Mehmood  
+**Student:** Tayyaba Noor(24-NTU-CS-FL-1094)  
 
 ---
 
@@ -30,8 +30,8 @@ To ensure compatibility with the Wokwi simulated network environment (`10.13.37.
 | **Wi-Fi Mode** | Station Mode (`WIFI_STA`) |
 | **SSID** | `J K` |
 | **Password** | *786786786* |
-| **Static IP Address** | `10.13.37.50` |
-| **Gateway Address** | `10.13.37.1` |
+| **Static IP Address** | `192.168.100.200` |
+| **Gateway Address** | `192.168.100.1` |
 | **Subnet Mask** | `255.255.255.0` |
 | **Primary DNS** | `8.8.8.8` |
 
@@ -49,8 +49,8 @@ To ensure compatibility with the Wokwi simulated network environment (`10.13.37.
 ```text
 Connecting to Wokwi-GUEST with Static IP...
 Connected! Static IP Details:
-IP Address:  10.13.37.50
-Gateway:     10.13.37.1
+IP Address:  192.168.100.200
+Gateway:     192.168.100.1
 Subnet Mask: 255.255.255.0
 Primary DNS: 8.8.8.8
 ```
